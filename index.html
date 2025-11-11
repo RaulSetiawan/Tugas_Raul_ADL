@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tugas Mata Kuliah Deep Learning</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Tugas Mata Kuliah Deep Learning</h1>
+      <div class="meta">
+        Nama: Muhamad Raul Setiawan &nbsp; NPM: 50422957 &nbsp; Kelas: 4IA03
+      </div>
+    </header>
+    <div class="container">
+      <aside class="sidebar">
+        <h2>Daftar Tugas:</h2>
+        <ol>
+          <li>
+            <a href="#" data-page="calculator">Calculator Operator Logika</a>
+          </li>
+          <li>
+            <a href="#" data-page="wordpred">Prediksi Kata (Bidirectional)</a>
+          </li>
+          <li><a href="#" data-page="stockpred">Prediksi Harga Saham</a></li>
+        </ol>
+      </aside>
+      <main id="main-area" class="main-area">
+        <div id="welcome" class="panel">
+          <h2>Selamat Datang Di Forum Tugas</h2>
+        </div>
+        <!-- Calculator panel -->
+        <div id="calculator" class="panel hidden">
+          <h3>Calculator Operator Logika</h3>
+          <label>A: <input id="calc-a" type="number" value="1" /></label>
+          <label>B: <input id="calc-b" type="number" value="0" /></label>
+          <label
+            >Operator:
+            <select id="calc-op">
+              <option value="and">AND</option>
+              <option value="or">OR</option>
+              <option value="xor">XOR</option>
+            </select>
+          </label>
+          <button id="calc-run">Hitung</button>
+          <div id="calc-result" class="result"></div>
+        </div>
+        <!-- Word prediction panel -->
+        <div id="wordpred" class="panel hidden">
+          <h3>Prediksi Kata (mock Bidirectional)</h3>
+          <textarea id="word-text" rows="3" style="width: 100%">
+contoh teks</textarea
+          >
+          <button id="word-run">Prediksi Kata Selanjutnya</button>
+          <div id="word-result" class="result"></div>
+        </div>
+        <!-- Stock prediction panel -->
+        <!-- Stock prediction panel (revisi) -->
+        <div id="stockpred" class="panel hidden">
+          <h3>Prediksi Harga Saham (Data Asli)</h3>
+          <p>
+            Masukkan simbol saham (contoh: <b>TLKM</b>, <b>BBCA</b>,
+            <b>BMRI</b>)
+          </p>
+          <label
+            >Symbol: <input id="stock-symbol" placeholder="Contoh: TLKM"
+          /></label>
+          <button id="stock-run" class="btn">Prediksi</button>
+          <div id="stock-result" class="result"></div>
+        </div>
+      </main>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+  </body>
+</html>

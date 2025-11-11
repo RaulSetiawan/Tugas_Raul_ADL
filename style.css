@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: #333;
+}
+
+header {
+  background: #2563eb; /* biru cerah */
+  color: white;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.meta {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.container {
+  display: flex;
+  min-height: 80vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #eef2ff; /* biru muda lembut */
+  padding: 20px;
+  border-right: 1px solid #c7d2fe;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+  color: #1e3a8a;
+}
+
+.main-area {
+  flex: 1;
+  padding: 30px;
+  background: #ffffff;
+}
+
+.panel {
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.hidden {
+  display: none;
+}
+
+.result {
+  margin-top: 12px;
+  padding: 10px;
+  background: #e0f2fe; /* biru pastel */
+  border-radius: 6px;
+  color: #0c4a6e;
+  border: 1px solid #bae6fd;
+}
+
+label {
+  display: block;
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+input,
+textarea,
+select {
+  padding: 8px;
+  margin-top: 4px;
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 16px;
+  margin-top: 10px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
